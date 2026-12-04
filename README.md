@@ -79,9 +79,12 @@ Jorge Arturo Simental Beaven Murúa
 
 Business Analyst | Data Analytics | Business Intelligence
 
-kpis-dashboard.png
+
 <img width="1427" height="801" alt="image" src="https://github.com/user-attachments/assets/57904611-e855-4b7d-8996-e99f9b2d040e" />
 
-funnel-dashboard.png
 
-cohort-dashboard.png
+<img width="1407" height="802" alt="image" src="https://github.com/user-attachments/assets/e6ce2d6d-365b-424e-9887-0614f667fb44" />
+
+
+<img width="1428" height="803" alt="image" src="https://github.com/user-attachments/assets/dc9164d5-ad51-4750-9d46-1fcfb94ffb0f" />
+
