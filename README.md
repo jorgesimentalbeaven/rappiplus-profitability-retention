@@ -91,3 +91,9 @@ Business Analyst | Data Analytics | Business Intelligence
 
 <img width="1428" height="803" alt="image" src="https://github.com/user-attachments/assets/dc9164d5-ad51-4750-9d46-1fcfb94ffb0f" />
 
+---
+
+## Portfolio
+
+🔗 Portfolio Principal:
+https://github.com/jorgesimentalbeaven/jorge-simental-portfolio
