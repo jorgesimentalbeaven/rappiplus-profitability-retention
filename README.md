@@ -1,5 +1,7 @@
 # RappiPlus | Rentabilidad, Conversión y Retención
 
+## Business Intelligence | Data Analytics | SQL | Python | Power BI
+
 ## Objetivo
 
 Analizar el desempeño de una plataforma digital de suscripción para comprender la relación entre rentabilidad, comportamiento de usuarios, conversión y retención.
