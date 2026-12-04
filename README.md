@@ -78,3 +78,9 @@ La rentabilidad no depende únicamente de las ventas. El comportamiento de los u
 Jorge Arturo Simental Beaven Murúa
 
 Business Analyst | Data Analytics | Business Intelligence
+
+kpis-dashboard.png
+
+funnel-dashboard.png
+
+cohort-dashboard.png
