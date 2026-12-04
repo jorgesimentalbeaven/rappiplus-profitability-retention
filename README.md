@@ -81,6 +81,12 @@ Business Analyst | Data Analytics | Business Intelligence
 
 ---
 
+## Dashboard Overview
+
+![Dashboard](dashboard-overview.png)
+
+---
+
 <img width="1427" height="801" alt="image" src="https://github.com/user-attachments/assets/57904611-e855-4b7d-8996-e99f9b2d040e" />
 
 ---
